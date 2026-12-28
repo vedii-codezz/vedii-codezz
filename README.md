@@ -1,13 +1,13 @@
 <p>
 <a href="https://bedantikamondal-personalportfolio.vercel.app">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vedii-codezz/vedii-codezz/main/assets/banner-dark.svg">
     <img src="assets/banner-light.svg" width="100%" alt="Bedantika Mondal. Built to think. Made to feel. A lotus inside a ring of alpona, the rice-paste floor art of Bengal.">
   </picture>
 </a>
 </p>
 
-I'm Vedii, aka Bedantika Mondal , a creative developer studying computer science (AI/ML) at Techno India University. I build AI tools that show their reasoning, and interfaces people enjoy using.
+I'm Vedii, aka Bedantika Mondal, a creative developer studying computer science (AI/ML) at Techno India University. I build AI tools that show their reasoning, and interfaces people enjoy using.
 
 **[Portfolio](https://bedantikamondal-personalportfolio.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/bedantikamondal2007/)** · **[Email](mailto:bedantikamondal28@gmail.com)**
 
@@ -65,3 +65,12 @@ Python, FastAPI, React, Three.js · [Landing page](https://assay-tan.vercel.app)
 **Build:** TypeScript, JavaScript, Python, React, Next.js, FastAPI, Tailwind CSS<br>
 **Bring to life:** Three.js, GSAP, Framer Motion, Spline<br>
 **Make it think:** Gemini API, multi-agent systems, NumPy
+
+## Days in bloom
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vedii-codezz/vedii-codezz/main/assets/bloom-dark.svg">
+    <img src="assets/bloom-light.svg" width="100%" alt="Calendar of my GitHub contributions over the last 26 weeks. Quiet days are rice dots; busier days open into larger flowers. Updated daily.">
+  </picture>
+</p>
