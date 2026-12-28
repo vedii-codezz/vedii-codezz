@@ -7,7 +7,7 @@
 </a>
 </p>
 
-I'm Vedii, a creative developer studying computer science (AI/ML) at Techno India University. I build AI tools that show their reasoning, and interfaces people enjoy using.
+I'm Vedii, aka Bedantika Mondal , a creative developer studying computer science (AI/ML) at Techno India University. I build AI tools that show their reasoning, and interfaces people enjoy using.
 
 **[Portfolio](https://bedantikamondal-personalportfolio.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/bedantikamondal2007/)** · **[Email](mailto:bedantikamondal28@gmail.com)**
 
